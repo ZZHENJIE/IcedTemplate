@@ -1,0 +1,15 @@
+[package]
+name = "IcedTemplate"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "iced_template"
+
+[dependencies]
+anyhow = "1.0.103"
+iced = { version = "0.14.0", features = ["tokio"] }
+open = "5.3.5"
+serde = { version = "1.0.228", features = ["derive"] }
+tracing = "0.1.44"
+zzhenjie-utils = { git = "https://github.com/ZZHENJIE/RustUtils" }
